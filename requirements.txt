@@ -1,0 +1,12 @@
+# ISG Dijital İkiz — Adım 1 bağımlılıkları
+# Kurulum: pip install -r requirements.txt
+
+mediapipe==0.10.14
+opencv-python==4.10.0.84
+numpy>=1.24.0
+
+# Adım 2'de eklenecekler (şimdilik yorum satırı):
+ultralytics       # YOLOv8 (çok kişi tespiti)
+fastapi           # Backend API
+websockets        # Gerçek zamanlı iletişim
+uvicorn           # FastAPI sunucusu
